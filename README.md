@@ -1,6 +1,5 @@
 # 🚗 Riyasewana Redesign - UI/UX Case Study
 
-![Project Banner](https://your-image-link-here.com/banner.png) 
 ## 📌 Overview
 **Riyasewana.com** is one of Sri Lanka’s largest and most visited online marketplaces for buying and selling motor vehicles, including cars, motorcycles, vans, and spare parts. While the platform is highly functional and widely used, its visual design and user flow have remained largely unchanged for years, leading to a fragmented user experience in a modern digital landscape.
 
@@ -43,7 +42,6 @@ I redesigned 15 high-fidelity interfaces focusing on **simplicity, speed, and se
 | Resource | Link |
 | :--- | :--- |
 | **Interactive Figma Prototype** | [Click here to View Prototype](https://www.figma.com/design/M3NuxPDrkB3hYtDBLFW57w/Untitled?node-id=18-2&t=DxGLrNAQKr8gahPs-1) |
-| **Video Demonstration** | [Watch the Demo Video](https://your-video-link-here.com) |
 
 ---
 
